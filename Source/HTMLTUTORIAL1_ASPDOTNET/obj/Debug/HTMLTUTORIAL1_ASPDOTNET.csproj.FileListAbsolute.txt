@@ -1,0 +1,2 @@
+D:\C#\Source\HTMLTUTORIAL1_ASPDOTNET\obj\Debug\HTMLTUTORIAL1_ASPDOTNET.csproj.AssemblyReference.cache
+D:\C#\Source\HTMLTUTORIAL1_ASPDOTNET\obj\Debug\HTMLTUTORIAL1_ASPDOTNET.csproj.CoreCompileInputs.cache

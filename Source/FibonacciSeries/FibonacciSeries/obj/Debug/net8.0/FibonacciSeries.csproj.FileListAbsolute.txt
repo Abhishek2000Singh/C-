@@ -1,0 +1,14 @@
+D:\C#\Source\FibonacciSeries\FibonacciSeries\bin\Debug\net8.0\FibonacciSeries.exe
+D:\C#\Source\FibonacciSeries\FibonacciSeries\bin\Debug\net8.0\FibonacciSeries.deps.json
+D:\C#\Source\FibonacciSeries\FibonacciSeries\bin\Debug\net8.0\FibonacciSeries.runtimeconfig.json
+D:\C#\Source\FibonacciSeries\FibonacciSeries\bin\Debug\net8.0\FibonacciSeries.dll
+D:\C#\Source\FibonacciSeries\FibonacciSeries\bin\Debug\net8.0\FibonacciSeries.pdb
+D:\C#\Source\FibonacciSeries\FibonacciSeries\obj\Debug\net8.0\FibonacciSeries.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Source\FibonacciSeries\FibonacciSeries\obj\Debug\net8.0\FibonacciSeries.AssemblyInfoInputs.cache
+D:\C#\Source\FibonacciSeries\FibonacciSeries\obj\Debug\net8.0\FibonacciSeries.AssemblyInfo.cs
+D:\C#\Source\FibonacciSeries\FibonacciSeries\obj\Debug\net8.0\FibonacciSeries.csproj.CoreCompileInputs.cache
+D:\C#\Source\FibonacciSeries\FibonacciSeries\obj\Debug\net8.0\FibonacciSeries.dll
+D:\C#\Source\FibonacciSeries\FibonacciSeries\obj\Debug\net8.0\refint\FibonacciSeries.dll
+D:\C#\Source\FibonacciSeries\FibonacciSeries\obj\Debug\net8.0\FibonacciSeries.pdb
+D:\C#\Source\FibonacciSeries\FibonacciSeries\obj\Debug\net8.0\FibonacciSeries.genruntimeconfig.cache
+D:\C#\Source\FibonacciSeries\FibonacciSeries\obj\Debug\net8.0\ref\FibonacciSeries.dll

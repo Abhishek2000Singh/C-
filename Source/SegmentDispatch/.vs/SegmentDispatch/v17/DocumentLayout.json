@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\Source\\SegmentDispatch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9516361-9F60-4E08-B1A6-7777754020FB}|SegmentDispatch.csproj|d:\\c#\\source\\segmentdispatch\\dispatchhome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C9516361-9F60-4E08-B1A6-7777754020FB}|SegmentDispatch.csproj|solutionrelative:dispatchhome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9516361-9F60-4E08-B1A6-7777754020FB}|SegmentDispatch.csproj|d:\\c#\\source\\segmentdispatch\\segmentjs.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C9516361-9F60-4E08-B1A6-7777754020FB}|SegmentDispatch.csproj|solutionrelative:segmentjs.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9516361-9F60-4E08-B1A6-7777754020FB}|SegmentDispatch.csproj|D:\\C#\\Source\\SegmentDispatch\\dispatchhome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9516361-9F60-4E08-B1A6-7777754020FB}|SegmentDispatch.csproj|solutionrelative:dispatchhome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SegmentJS.js",
+              "DocumentMoniker": "D:\\C#\\Source\\SegmentDispatch\\SegmentJS.js",
+              "RelativeDocumentMoniker": "SegmentJS.js",
+              "ToolTip": "D:\\C#\\Source\\SegmentDispatch\\SegmentJS.js",
+              "RelativeToolTip": "SegmentJS.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-04-24T09:16:37.423Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DispatchHome.aspx.cs",
+              "DocumentMoniker": "D:\\C#\\Source\\SegmentDispatch\\DispatchHome.aspx.cs",
+              "RelativeDocumentMoniker": "DispatchHome.aspx.cs",
+              "ToolTip": "D:\\C#\\Source\\SegmentDispatch\\DispatchHome.aspx.cs",
+              "RelativeToolTip": "DispatchHome.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T06:36:20.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DispatchHome.aspx",
+              "DocumentMoniker": "D:\\C#\\Source\\SegmentDispatch\\DispatchHome.aspx",
+              "RelativeDocumentMoniker": "DispatchHome.aspx",
+              "ToolTip": "D:\\C#\\Source\\SegmentDispatch\\DispatchHome.aspx",
+              "RelativeToolTip": "DispatchHome.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-24T06:16:48.771Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
